@@ -4,7 +4,7 @@
 |---|---|---|---|
 | Jueves 01 | Estafas 1 de abril | 4 | `01_Estafas_1_de_abril` |
 | Sábado 03 | Ahorro en cuenta aparte | 1 | `03_Ahorro_en_cuenta_aparte` |
-| Lunes 05 | Punto de equilibrio | 4 | `05_Punto_de_equilibrio` |
+| Lunes 05 | Punto de equilibrio | 5 | `05_Punto_de_equilibrio` |
 | Miércoles 07 | Tip entender la empresa | 1 | `07_Tip_entender_la_empresa` |
 | Jueves 08 | Falso guru de inversion | 5 | `08_Falso_guru_de_inversion` |
 | Sábado 10 | Sube tu ahorro con tu ingreso | 1 | `10_Sube_tu_ahorro_con_tu_ingreso` |
